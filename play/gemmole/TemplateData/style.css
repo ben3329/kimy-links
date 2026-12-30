@@ -1,0 +1,10 @@
+/* 세로 게임이라 넓은 창에서는 가운데 세로 칸에만 그린다. 옆은 올린 곳의 배경이나 굴 색이 보인다. */
+html, body { margin: 0; height: 100%; overflow: hidden; background: #1c1410; }
+body { user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; touch-action: none; }
+.stage { position: fixed; top: 0; bottom: 0; left: 50%; width: min(100vw, calc(100vh * 0.6)); transform: translateX(-50%); }
+@supports (height: 100dvh) { .stage { width: min(100vw, calc(100dvh * 0.6)); } }
+canvas { display: block; width: 100%; height: 100%; outline: none; background: #1c1410; }
+.loading { position: absolute; left: 20%; right: 20%; top: 50%; pointer-events: none; }
+.track { height: 12px; border-radius: 6px; background: #3a2a20; overflow: hidden; }
+.fill { height: 100%; width: 0; border-radius: 6px; background: #ffc83d; }
+.error { margin: 16px 0 0; color: #fff1d6; font: 14px/1.4 sans-serif; text-align: center; overflow-wrap: anywhere; }
